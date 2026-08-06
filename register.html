@@ -23,11 +23,11 @@
         }
     </script>
 </head>
-<body class="overflow-x-hidden antialiased bg-gray-50 dark:bg-slate-900 transition-colors duration-300 min-h-screen flex items-center justify-center py-10 relative">
+<body class="overflow-x-hidden antialiased bg-gray-50 dark:bg-slate-900 transition-colors duration-300 min-h-screen flex flex-col items-center justify-center py-10 px-4 relative">
 
     <!-- Background Removed -->
     
-    <div class="absolute top-6 ltr:right-6 rtl:left-6 z-20 flex items-center justify-center gap-4">
+    <div class="w-full max-w-lg flex justify-end gap-4 mb-4 z-20 md:absolute md:top-6 md:ltr:right-6 md:rtl:left-6 md:mb-0 md:w-auto">
         <button class="theme-toggle-btn w-12 h-12 flex items-center justify-center rounded-full bg-gray-50 dark:bg-slate-800 text-slate-900 dark:text-white border border-gray-200 dark:border-gray-700 hover:bg-secondary hover:text-primary hover:border-secondary transition-all shadow-sm" title="Toggle Theme">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
         </button>
@@ -36,7 +36,7 @@
         </button>
     </div>
 
-    <div class="glass w-full max-w-lg p-10 rounded-3xl z-10 mx-4 shadow-2xl relative overflow-hidden gsap-fade-up">
+    <div class="glass w-full max-w-lg p-6 md:p-10 rounded-3xl z-10 shadow-2xl relative overflow-hidden gsap-fade-up">
         
         <div class="text-center mb-8 relative z-10">
             <a href="index.html" class="flex items-center justify-center gap-3 group inline-flex mb-2">
@@ -107,7 +107,7 @@
             </div>
         </div>
         
-        <p class="text-center text-sm text-gray-600 dark:text-gray-400 mt-6 relative z-10">Already have an account? <a href="login.html" class="text-primary dark:text-secondary font-medium hover:underline">Sign In</a></p>
+        <p class="text-center text-sm text-gray-600 dark:text-gray-400 mt-6 relative z-10">Already have an account? <a href="login.html" class="text-slate-900 dark:text-white font-medium hover:text-blue-600 dark:hover:text-secondary transition-colors">Sign In</a></p>
     </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
