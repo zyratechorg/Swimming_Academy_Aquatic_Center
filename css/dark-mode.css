@@ -1,0 +1,51 @@
+/* ==========================================================================
+   Dark Mode Variables & Overrides
+   ========================================================================== */
+.dark {
+  --surface-default: #0A0F1C;
+  --surface-subtle: #111827;
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --border-color: #1E293B;
+  
+  --glass-bg: rgba(10, 15, 28, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+.dark body {
+  background-color: var(--surface-default);
+  color: var(--text-primary);
+}
+
+.dark .premium-card {
+  background: var(--surface-subtle);
+  border-color: var(--border-color);
+}
+
+.dark .premium-card:hover {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.dark .text-gradient {
+  background: linear-gradient(135deg, #38BDF8, #818CF8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.dark .btn-outline {
+  border-color: currentColor;
+  color: inherit;
+}
+
+.dark .btn-outline:hover {
+  background: #F8FAFC;
+  color: #0A0F1C;
+}
+
+/* Specific component overrides for dark mode */
+.dark #navbar {
+  background: var(--glass-bg);
+  border-bottom: 1px solid var(--glass-border);
+}

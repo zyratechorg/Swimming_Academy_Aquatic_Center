@@ -1,0 +1,42 @@
+/* ==========================================================================
+   RTL Rules
+   ========================================================================== */
+[dir="rtl"] {
+  font-family: var(--font-body); /* Should ideally use an Arabic/Hebrew specific font if multi-lang, but keeping consistent */
+}
+
+/* Mirror layout spacing utilities automatically handled by Tailwind logical properties where possible, 
+   but specific CSS rules here for custom components */
+
+[dir="rtl"] .ml-auto { margin-left: 0; margin-right: auto; }
+[dir="rtl"] .mr-auto { margin-right: 0; margin-left: auto; }
+
+[dir="rtl"] .pr-4 { padding-right: 0; padding-left: 1rem; }
+[dir="rtl"] .pl-4 { padding-left: 0; padding-right: 1rem; }
+
+[dir="rtl"] .text-left { text-align: right; }
+[dir="rtl"] .text-right { text-align: left; }
+
+[dir="rtl"] .right-0 { right: auto; left: 0; }
+[dir="rtl"] .left-0 { left: auto; right: 0; }
+
+[dir="rtl"] .translate-x-full { transform: translateX(-100%); }
+[dir="rtl"] .-translate-x-full { transform: translateX(100%); }
+
+/* Swiper RTL */
+[dir="rtl"] .swiper-button-next { right: auto; left: 10px; transform: scaleX(-1); }
+[dir="rtl"] .swiper-button-prev { left: auto; right: 10px; transform: scaleX(-1); }
+
+/* Icons */
+[dir="rtl"] .rtl-mirror { transform: scaleX(-1); }
+
+/* Offcanvas Menu */
+[dir="rtl"] #mobile-menu {
+  right: auto;
+  left: 0;
+  transform: translateX(-100%);
+}
+
+[dir="rtl"] #mobile-menu.open {
+  transform: translateX(0);
+}

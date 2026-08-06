@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AQUARIA | Coming Soon</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    <link rel="stylesheet" href="css/rtl.css">
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: { primary: '#002147', secondary: '#00F2FE', accent: '#E5F3FF' },
+                    fontFamily: { heading: ['Outfit', 'sans-serif'], body: ['Inter', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="overflow-x-hidden antialiased bg-slate-900 text-white transition-colors duration-300 min-h-screen flex flex-col relative">
+
+    <div class="absolute inset-0 z-0 overflow-hidden">
+        <img src="images/spa_relax_1785937063060.png" alt="Background" class="w-full h-full object-cover filter brightness-50 opacity-40 mix-blend-overlay">
+        <!-- SVG Wave Animation -->
+        <svg class="absolute bottom-0 w-full h-[50vh] text-primary opacity-80" viewBox="0 0 1440 320" preserveAspectRatio="none">
+            <path fill="currentColor" fill-opacity="1" d="M0,192L48,197.3C96,203,192,213,288,229.3C384,245,480,267,576,250.7C672,235,768,181,864,181.3C960,181,1056,235,1152,234.7C1248,235,1344,181,1392,154.7L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z">
+                <animate attributeName="d" dur="10s" repeatCount="indefinite"
+                values="
+                M0,192L48,197.3C96,203,192,213,288,229.3C384,245,480,267,576,250.7C672,235,768,181,864,181.3C960,181,1056,235,1152,234.7C1248,235,1344,181,1392,154.7L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z;
+                M0,160L48,181.3C96,203,192,245,288,234.7C384,224,480,160,576,149.3C672,139,768,181,864,197.3C960,213,1056,203,1152,197.3C1248,192,1344,192,1392,192L1440,192L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z;
+                M0,192L48,197.3C96,203,192,213,288,229.3C384,245,480,267,576,250.7C672,235,768,181,864,181.3C960,181,1056,235,1152,234.7C1248,235,1344,181,1392,154.7L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z
+                "/>
+            </path>
+        </svg>
+    </div>
+
+    <div class="flex-1 container mx-auto px-4 z-10 flex flex-col items-center justify-center text-center py-20">
+        <a href="index.html" class="flex items-center justify-center gap-4 group inline-flex mb-8 gsap-fade-up">
+    <div class="relative flex items-center justify-center w-16 h-16 rounded-[16px] bg-gradient-to-br from-secondary to-blue-600 overflow-hidden shadow-lg shadow-secondary/30 group-hover:shadow-secondary/50 group-hover:scale-105 transition-all duration-300 shrink-0">
+        <svg class="w-10 h-10 text-white absolute transform group-hover:-translate-y-1 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0"></path>
+            <path d="M2 18c2-2 4-2 6 0s4 2 6 0 4-2 6 0"></path>
+            <path d="M2 6c2-2 4-2 6 0s4 2 6 0 4-2 6 0"></path>
+        </svg>
+    </div>
+    <span class="text-4xl font-heading font-black tracking-widest text-primary dark:text-white uppercase transition-colors">AQUARIA</span>
+</a>
+        <h1 class="mb-6 gsap-fade-up text-white" style="animation-delay: 0.1s;">A New Wave is Coming</h1>
+        <p class="lead max-w-xl mx-auto mb-12 text-gray-300 gsap-fade-up" style="animation-delay: 0.2s;">We are preparing something extraordinary. Our world-class aquatic center is opening its doors soon. Be the first to know.</p>
+        
+        <!-- Countdown -->
+        <div class="flex gap-4 md:gap-8 mb-16 justify-center gsap-fade-up" style="animation-delay: 0.3s;">
+            <div class="flex flex-col">
+                <span class="text-4xl md:text-6xl font-medium text-white mb-2" id="days">00</span>
+                <span class="text-xs tracking-widest text-secondary uppercase">Days</span>
+            </div>
+            <div class="text-4xl md:text-6xl font-medium text-gray-600">:</div>
+            <div class="flex flex-col">
+                <span class="text-4xl md:text-6xl font-medium text-white mb-2" id="hours">00</span>
+                <span class="text-xs tracking-widest text-secondary uppercase">Hours</span>
+            </div>
+            <div class="text-4xl md:text-6xl font-medium text-gray-600">:</div>
+            <div class="flex flex-col">
+                <span class="text-4xl md:text-6xl font-medium text-white mb-2" id="mins">00</span>
+                <span class="text-xs tracking-widest text-secondary uppercase">Mins</span>
+            </div>
+            <div class="text-4xl md:text-6xl font-medium text-gray-600 hidden md:block">:</div>
+            <div class="flex flex-col hidden md:flex">
+                <span class="text-4xl md:text-6xl font-medium text-white mb-2" id="secs">00</span>
+                <span class="text-xs tracking-widest text-secondary uppercase">Secs</span>
+            </div>
+        </div>
+
+        <!-- Notify Form -->
+        <form class="w-full max-w-md flex flex-col sm:flex-row gap-4 gsap-fade-up" style="animation-delay: 0.4s;">
+            <input type="email" placeholder="Enter your email address" class="flex-1 px-6 py-4 rounded-full bg-white/10 border border-white/20 text-white placeholder-gray-400 focus:outline-none focus:border-secondary transition-colors">
+            <button type="submit" class="btn-primary">Notify Me</button>
+        </form>
+    </div>
+
+    <!-- Footer Socials -->
+    <div class="w-full py-8 border-t border-white/10 relative z-10 gsap-fade-up" style="animation-delay: 0.5s;">
+        <div class="container mx-auto px-4 flex justify-center space-x-6">
+            <a href="#" class="text-gray-400 hover:text-white transition-colors"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg></a>
+            <a href="#" class="text-gray-400 hover:text-white transition-colors"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            gsap.fromTo('.gsap-fade-up', 
+                { y: 30, opacity: 0 },
+                { y: 0, opacity: 1, duration: 1, ease: 'power3.out', stagger: 0.1 }
+            );
+
+            // Simple Countdown
+            const countDownDate = new Date().getTime() + (30 * 24 * 60 * 60 * 1000); // 30 days from now
+            setInterval(function() {
+                const now = new Date().getTime();
+                const distance = countDownDate - now;
+                document.getElementById("days").innerHTML = Math.floor(distance / (1000 * 60 * 60 * 24)).toString().padStart(2, '0');
+                document.getElementById("hours").innerHTML = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)).toString().padStart(2, '0');
+                document.getElementById("mins").innerHTML = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60)).toString().padStart(2, '0');
+                if(document.getElementById("secs")) {
+                    document.getElementById("secs").innerHTML = Math.floor((distance % (1000 * 60)) / 1000).toString().padStart(2, '0');
+                }
+            }, 1000);
+        });
+    </script>
+</body>
+</html>

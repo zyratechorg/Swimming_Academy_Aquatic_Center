@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500&family=Outfit:wght@500;540;560;580&display=swap');
+
+/* ==========================================================================
+   Design Tokens & Variables
+   ========================================================================== */
+:root {
+  /* Brand Colors */
+  --color-primary: #002147;
+  --color-primary-rgb: 0, 33, 71;
+  --color-secondary: #00F2FE;
+  --color-secondary-rgb: 0, 242, 254;
+  --color-accent: #E5F3FF;
+  
+  /* Typography */
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  
+  /* Surface */
+  --surface-default: #FFFFFF;
+  --surface-subtle: #F8FAFC;
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --border-color: #E2E8F0;
+  
+  /* Glassmorphism */
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.4);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 33, 71, 0.05);
+
+  /* Spacing & Transitions */
+  --transition-smooth: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* ==========================================================================
+   Global Resets & Base Styles
+   ========================================================================== */
+html {
+  scroll-behavior: smooth;
+}
+
+html body {
+  font-family: var(--font-body);
+  color: var(--text-primary);
+  background-color: var(--surface-default);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html body h1, html body h2, html body h3, html body h4, html body h5, html body h6 {
+  font-family: var(--font-heading);
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+html body h1 { font-weight: 500; font-size: clamp(40px, 5vw, 64px); }
+html body h2 { font-weight: 500; font-size: clamp(32px, 4vw, 48px); }
+html body h3 { font-weight: 500; font-size: clamp(24px, 3vw, 32px); }
+html body h4 { font-weight: 500; font-size: clamp(18px, 2vw, 24px); }
+html body h5 { font-weight: 500; font-size: clamp(16px, 1.5vw, 20px); }
+html body h6 { font-weight: 500; font-size: clamp(14px, 1.2vw, 16px); }
+html body p { font-weight: 400; font-size: clamp(14px, 1.2vw, 16px); line-height: 1.6; color: var(--text-secondary); }
+html body .lead { font-weight: 400; font-size: clamp(16px, 1.5vw, 20px); }
+
+/* ==========================================================================
+   Utility Classes
+   ========================================================================== */
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--color-primary), #003b80);
+  color: #fff;
+  font-weight: 520;
+  padding: 14px 32px;
+  border-radius: 9999px;
+  transition: var(--transition-smooth);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary::before {
+  content: '';
+  position: absolute;
+  top: 0; left: -100%;
+  width: 100%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+  transition: all 0.5s ease;
+}
+
+.btn-primary:hover::before {
+  left: 100%;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 33, 71, 0.15);
+}
+
+.btn-secondary {
+  background: var(--color-secondary);
+  color: var(--color-primary);
+  font-weight: 600;
+  padding: 14px 32px;
+  border-radius: 9999px;
+  transition: var(--transition-smooth);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-secondary::before {
+  content: '';
+  position: absolute;
+  top: 0; left: -100%;
+  width: 100%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.5), transparent);
+  transition: all 0.5s ease;
+}
+
+.btn-secondary:hover::before {
+  left: 100%;
+}
+
+.btn-secondary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 242, 254, 0.35);
+  background: #fff;
+}
+
+.btn-outline {
+  border: 2px solid currentColor;
+  color: inherit;
+  font-weight: 520;
+  padding: 12px 30px;
+  border-radius: 9999px;
+  transition: var(--transition-smooth);
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-outline:hover {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+/* ==========================================================================
+   Animations
+   ========================================================================== */
+@keyframes waterWave {
+  0% { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+  50% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+  100% { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+}
+
+.blob-shape {
+  animation: waterWave 8s ease-in-out infinite;
+}
+
+/* Cards rules */
+.premium-card {
+  background: var(--surface-default);
+  border-radius: 24px;
+  overflow: hidden;
+  transition: var(--transition-smooth);
+  border: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.premium-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 33, 71, 0.08);
+}
+
+.premium-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  object-position: center;
+  transition: var(--transition-smooth);
+}
+
+.premium-card:hover img {
+  transform: scale(1.05);
+}
+
+.premium-card-content {
+  padding: 32px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.premium-card-content .btn-primary {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+/* ==========================================================================
+   Layout Constraints
+   ========================================================================== */
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1200px !important;
+  }
+}
+
+@media (min-width: 1536px) {
+  .container {
+    max-width: 1280px !important;
+  }
+}

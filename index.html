@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AQUARIA | Premium Swimming Academy</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <meta name="description" content="AQUARIA Premium Swimming Academy & Aquatic Center. Luxury pools, expert coaches, and world-class aquatic wellness.">
+    
+    <!-- CSS Dependencies -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    <link rel="stylesheet" href="css/rtl.css">
+    
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#002147',
+                        secondary: '#00F2FE',
+                        accent: '#E5F3FF',
+                    },
+                    fontFamily: {
+                        heading: ['Outfit', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="overflow-x-hidden antialiased bg-white dark:bg-slate-900 transition-colors duration-300">
+
+    <!-- Navbar -->
+    <header id="navbar" class="fixed w-full top-0 z-50 transition-all duration-300 bg-transparent py-4 text-white">
+        <div class="container mx-auto px-4 md:px-8 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3 group inline-flex">
+    <div class="relative flex items-center justify-center w-10 h-10 rounded-[10px] bg-gradient-to-br from-secondary to-blue-600 overflow-hidden shadow-lg shadow-secondary/30 group-hover:shadow-secondary/50 group-hover:scale-105 transition-all duration-300 shrink-0">
+        <svg class="w-6 h-6 text-white absolute transform group-hover:-translate-y-1 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0"></path>
+            <path d="M2 18c2-2 4-2 6 0s4 2 6 0 4-2 6 0"></path>
+            <path d="M2 6c2-2 4-2 6 0s4 2 6 0 4-2 6 0"></path>
+        </svg>
+    </div>
+    <span class="text-2xl font-heading font-black tracking-widest text-white uppercase transition-colors">AQUARIA</span>
+</a>
+            
+            <!-- Desktop Menu -->
+            <nav class="hidden xl:flex items-center space-x-8 rtl:space-x-reverse">
+                <a href="index.html" class="font-medium hover:text-secondary transition-colors text-secondary font-medium">Home</a>
+                <a href="home-2.html" class="font-medium hover:text-secondary transition-colors">Home 2</a>
+                <a href="about.html" class="font-medium hover:text-secondary transition-colors">About</a>
+                <a href="services.html" class="font-medium hover:text-secondary transition-colors">Services</a>
+                <a href="pricing.html" class="font-medium hover:text-secondary transition-colors">Pricing</a>
+                <a href="contact.html" class="font-medium hover:text-secondary transition-colors">Contact</a>
+            </nav>
+
+            <div class="hidden xl:flex items-center space-x-3 rtl:space-x-reverse">
+                <button class="theme-toggle-btn w-10 h-10 flex items-center justify-center rounded-full bg-white/10 border border-white/20 text-white hover:bg-secondary hover:text-primary hover:border-secondary transition-all shadow-sm" title="Toggle Theme">
+                    <svg class="w-5 h-5 dark:hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+                    <svg class="w-5 h-5 hidden dark:block text-white" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z"></path></svg>
+                </button>
+                <button class="rtl-toggle-btn w-10 h-10 flex items-center justify-center rounded-full bg-white/10 border border-white/20 text-white hover:bg-secondary hover:text-primary hover:border-secondary transition-all shadow-sm" title="Toggle RTL">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path></svg>
+                </button>
+                <a href="login.html" class="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 border border-white/20 text-white hover:bg-secondary hover:text-primary hover:border-secondary transition-all shadow-sm" title="Login">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                </a>
+                <button class="enroll-btn btn-primary text-base py-2.5 px-8 ml-2 shadow-lg shadow-secondary/20 hover:shadow-secondary/40">Enroll Now</button>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button id="mobile-menu-btn" class="xl:hidden p-2 text-white">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Offcanvas Mobile Menu -->
+    <div id="menu-overlay" class="fixed inset-0 bg-black bg-opacity-50 z-[60] hidden transition-opacity"></div>
+    <div id="mobile-menu" class="fixed top-0 right-0 h-full w-[320px] bg-white dark:bg-slate-900 z-[70] transform translate-x-full transition-transform duration-300 shadow-2xl flex flex-col text-slate-900 dark:text-white">
+        <div class="p-6 flex justify-between items-center border-b dark:border-gray-800">
+            <span class="text-2xl font-heading font-medium text-gradient">AQUARIA</span>
+            <button id="mobile-menu-close" class="p-2 text-gray-500 hover:text-primary dark:text-gray-400">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+        </div>
+        <nav class="flex-1 overflow-y-auto p-6 space-y-2">
+            <a href="index.html" class="block text-lg font-medium px-4 py-3 rounded-xl bg-secondary/10 text-secondary transition-all">Home</a>
+            <a href="home-2.html" class="block text-lg font-medium px-4 py-3 rounded-xl hover:bg-gray-50 dark:hover:bg-slate-800 hover:text-secondary transition-all">Home 2</a>
+            <a href="about.html" class="block text-lg font-medium px-4 py-3 rounded-xl hover:bg-gray-50 dark:hover:bg-slate-800 hover:text-secondary transition-all">About</a>
+            <a href="services.html" class="block text-lg font-medium px-4 py-3 rounded-xl hover:bg-gray-50 dark:hover:bg-slate-800 hover:text-secondary transition-all">Services</a>
+            <a href="pricing.html" class="block text-lg font-medium px-4 py-3 rounded-xl hover:bg-gray-50 dark:hover:bg-slate-800 hover:text-secondary transition-all">Pricing</a>
+            <a href="contact.html" class="block text-lg font-medium px-4 py-3 rounded-xl hover:bg-gray-50 dark:hover:bg-slate-800 hover:text-secondary transition-all">Contact</a>
+                    </nav>
+        <div class="p-6 border-t dark:border-gray-800 space-y-6">
+            <div class="flex items-center justify-center gap-4">
+                <button class="theme-toggle-btn w-12 h-12 flex items-center justify-center rounded-full bg-gray-50 dark:bg-slate-800 text-slate-900 dark:text-white border border-gray-200 dark:border-gray-700 hover:bg-secondary hover:text-primary hover:border-secondary transition-all shadow-sm" title="Toggle Theme">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+                </button>
+                <button class="rtl-toggle-btn w-12 h-12 flex items-center justify-center rounded-full bg-gray-50 dark:bg-slate-800 text-slate-900 dark:text-white border border-gray-200 dark:border-gray-700 hover:bg-secondary hover:text-primary hover:border-secondary transition-all shadow-sm" title="Toggle RTL">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path></svg>
+                </button>
+                <a href="login.html" class="w-12 h-12 flex items-center justify-center rounded-full bg-gray-50 dark:bg-slate-800 text-slate-900 dark:text-white border border-gray-200 dark:border-gray-700 hover:bg-secondary hover:text-primary hover:border-secondary transition-all shadow-sm" title="Login">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                </a>
+            </div>
+            <button class="enroll-btn btn-primary w-full justify-center">Enroll Now</button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="images/hero_1_1785937011467.png" alt="AQUARIA Hero Pool" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-black/70 z-10"></div>
+        </div>
+        <div class="container mx-auto px-4 z-20 text-center text-white pt-20">
+            <h1 class="gsap-fade-up mb-6 drop-shadow-2xl text-white">Master the Element <br>of Water</h1>
+            <p class="gsap-fade-up lead mb-10 max-w-2xl mx-auto drop-shadow-xl text-white/90 font-medium" style="animation-delay: 0.2s;">Experience world-class aquatic training, luxury wellness, and a community dedicated to excellence.</p>
+            <div class="gsap-fade-up flex flex-col sm:flex-row justify-center gap-4" style="animation-delay: 0.4s;">
+                <a href="services.html" class="btn-primary">Explore Programs</a>
+                <a href="pricing.html" class="btn-outline text-white border-white/50 bg-white/10 backdrop-blur-md hover:!bg-white hover:!text-primary">View Memberships</a>
+            </div>
+        </div>
+        <!-- Scroll Down indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 z-20 animate-bounce">
+            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+        </div>
+    </section>
+
+    <!-- Section 1: Introduction (Water Blob Shape) -->
+    <section class="py-24 bg-white dark:bg-slate-900 relative">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/2 relative gsap-img-reveal">
+                    <div class="blob-shape overflow-hidden w-full max-w-[500px] aspect-square mx-auto">
+                        <img src="images/kids_swimming_1785937034737.png" alt="Kids Swimming" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="lg:w-1/2 gsap-fade-up text-center ltr:lg:text-left rtl:lg:text-right flex flex-col items-center lg:items-start">
+                    <h4 class="text-secondary font-medium tracking-widest uppercase mb-2">Welcome to Aquaria</h4>
+                    <h2 class="mb-6">Building Confidence, One Stroke at a Time.</h2>
+                    <p class="mb-8">Whether you are a beginner looking to conquer your fear of water or an athlete aiming for the gold, AQUARIA provides personalized training in a state-of-the-art facility.</p>
+                    <div class="grid grid-cols-2 gap-8 mb-8 text-center ltr:lg:text-left rtl:lg:text-right w-full max-w-sm lg:max-w-none">
+                        <div class="flex flex-col items-center lg:items-start">
+                            <h3 class="text-primary dark:text-white font-medium mb-1">15+</h3>
+                            <p class="text-sm">Olympic Pools</p>
+                        </div>
+                        <div class="flex flex-col items-center lg:items-start">
+                            <h3 class="text-primary dark:text-white font-medium mb-1">50k+</h3>
+                            <p class="text-sm">Happy Swimmers</p>
+                        </div>
+                    </div>
+                    <a href="about.html" class="btn-primary">Discover Our Story</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Premium Programs (4 Cards Desktop, 2x2 Mobile) -->
+    <section class="py-24 bg-gray-50 dark:bg-slate-800">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-16 gsap-fade-up">
+                <h2 class="mb-4">Aquatic Programs</h2>
+                <p>Designed for every age and skill level. Find the perfect program tailored to your goals.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Card 1 -->
+                <div class="premium-card gsap-fade-up">
+                    <img src="images/kids_swimming_1785937034737.png" alt="Toddler Swim">
+                    <div class="premium-card-content">
+                        <h4 class="mb-2 dark:text-white">Toddler Splash</h4>
+                        <p class="mb-6 text-sm">Gentle introduction to water for children aged 1-4 years, focusing on safety and comfort.</p>
+                        <a href="services.html" class="btn-primary w-full text-sm">Learn More</a>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="premium-card gsap-fade-up" style="animation-delay: 0.1s;">
+                    <img src="images/youth_swimmer_1785946787792.png" alt="Youth Academy">
+                    <div class="premium-card-content">
+                        <h4 class="mb-2 dark:text-white">Youth Academy</h4>
+                        <p class="mb-6 text-sm">Developing stroke technique and endurance for older children.</p>
+                        <a href="services.html" class="btn-primary w-full text-sm">Learn More</a>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="premium-card gsap-fade-up" style="animation-delay: 0.2s;">
+                    <img src="images/adult_swimmer_1785946801592.png" alt="Adult Fitness">
+                    <div class="premium-card-content">
+                        <h4 class="mb-2 dark:text-white">Adult Fitness</h4>
+                        <p class="mb-6 text-sm">Lap swimming, water aerobics, and masterclasses for adult fitness and health.</p>
+                        <a href="services.html" class="btn-primary w-full text-sm">Learn More</a>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="premium-card gsap-fade-up" style="animation-delay: 0.3s;">
+                    <img src="images/spa_relax_1785937063060.png" alt="Wellness Spa">
+                    <div class="premium-card-content">
+                        <h4 class="mb-2 dark:text-white">Wellness & Spa</h4>
+                        <p class="mb-6 text-sm">Hydrotherapy, saunas, and relaxation pools for ultimate post-workout recovery.</p>
+                        <a href="services.html" class="btn-primary w-full text-sm">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: World-Class Instructors -->
+    <section class="py-32 bg-white dark:bg-slate-900 overflow-hidden">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row-reverse items-center gap-20">
+                <!-- Image Composition -->
+                <div class="lg:w-1/2 relative w-full">
+                    <!-- Decorative Background Blob -->
+                    <div class="absolute -inset-4 bg-gradient-to-r from-secondary/20 to-primary/20 rounded-[3rem] transform rotate-3 blur-2xl"></div>
+                    
+                    <div class="relative rounded-[2.5rem] overflow-hidden shadow-2xl gsap-img-reveal">
+                        <img src="images/coach_david_1785947289124.png" alt="Instructor" class="w-full h-[550px] object-cover hover:scale-105 transition-transform duration-1000">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                        
+                        <!-- Floating Glass Card (Bottom Left) -->
+                        <div class="absolute bottom-6 left-6 right-6 sm:right-auto sm:w-80 glass p-6 rounded-2xl border border-white/20 backdrop-blur-xl bg-white/10">
+                            <div class="flex items-center gap-4 mb-2">
+                                <div class="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-primary">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                                </div>
+                                <div>
+                                    <h4 class="text-white font-medium text-lg leading-tight">David Kim</h4>
+                                    <p class="text-secondary text-sm font-medium">Head Coach</p>
+                                </div>
+                            </div>
+                            <p class="text-gray-300 text-sm mt-3">Former Olympian dedicated to unlocking your aquatic potential.</p>
+                        </div>
+                        
+                        <!-- Floating Badge (Top Right) -->
+                        <div class="absolute top-6 right-6 bg-white/90 dark:bg-slate-800/90 backdrop-blur-md px-4 py-2 rounded-full shadow-lg flex items-center gap-2 border border-white/20">
+                            <span class="text-yellow-400">★</span>
+                            <span class="font-medium text-sm dark:text-white text-primary">4.9/5 Rating</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Text Content -->
+                <div class="lg:w-1/2 gsap-fade-up text-center ltr:lg:text-left rtl:lg:text-right flex flex-col items-center lg:items-start">
+                    <h4 class="text-secondary tracking-[0.2em] uppercase mb-4 text-sm font-medium">Expert Guidance</h4>
+                    <h2 class="mb-6 leading-tight">Learn From the Best <br class="hidden lg:block">in the Industry.</h2>
+                    <p class="mb-10 text-lg">Our coaching staff consists of former Olympic athletes, certified national trainers, and passionate educators dedicated to excellence.</p>
+                    
+                    <div class="space-y-6 mb-12 w-full max-w-md lg:max-w-none">
+                        <div class="flex flex-col lg:flex-row items-center lg:items-start text-center ltr:lg:text-left rtl:lg:text-right">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-accent dark:bg-slate-800 flex items-center justify-center text-primary dark:text-secondary mb-3 lg:mb-0 lg:mr-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            </div>
+                            <div>
+                                <h5 class="font-medium mb-1">Internationally Certified</h5>
+                                <p class="text-sm text-gray-500">Trainers holding FINA and ASCA elite certifications.</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-col lg:flex-row items-center lg:items-start text-center ltr:lg:text-left rtl:lg:text-right">
+                             <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-accent dark:bg-slate-800 flex items-center justify-center text-primary dark:text-secondary mb-3 lg:mb-0 lg:mr-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                            </div>
+                            <div>
+                                <h5 class="font-medium mb-1">Video Stroke Analysis</h5>
+                                <p class="text-sm text-gray-500">Underwater camera feedback to perfect your technique.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="services.html" class="btn-primary hover:scale-105 transition-transform">Meet The Team</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Testimonials (Swiper) -->
+    <section class="py-24 bg-primary text-white overflow-hidden relative">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-secondary rounded-full filter blur-[100px] opacity-30"></div>
+        <div class="container mx-auto px-4 relative z-10">
+            <h2 class="text-center mb-16 gsap-fade-up text-white">Success Stories</h2>
+            <div class="swiper testimonialSwiper pb-12">
+                <div class="swiper-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide h-auto">
+                        <div class="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 h-full flex flex-col">
+                            <div class="flex text-yellow-400 mb-4">
+                                ★★★★★
+                            </div>
+                            <p class="text-lg italic mb-6 text-white flex-grow">"My daughter was terrified of water before joining Aquaria. Within three months, she's swimming independently and loves every second of it. The coaches are phenomenal."</p>
+                            <div class="mt-auto">
+                                <h5 class="font-medium text-white">Emily R.</h5>
+                                <p class="text-sm text-gray-300">Parent of Toddler</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide h-auto">
+                        <div class="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 h-full flex flex-col">
+                            <div class="flex text-yellow-400 mb-4">
+                                ★★★★★
+                            </div>
+                            <p class="text-lg italic mb-6 text-white flex-grow">"As an adult learning to swim, I was hesitant. The Adult Fitness program is incredibly supportive and well-structured. The facilities are undeniably premium."</p>
+                            <div class="mt-auto">
+                                <h5 class="font-medium text-white">David M.</h5>
+                                <p class="text-sm text-gray-300">Adult Learner</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="swiper-slide h-auto">
+                        <div class="bg-white/10 p-8 rounded-2xl backdrop-blur-sm border border-white/20 h-full flex flex-col">
+                            <div class="flex text-yellow-400 mb-4">
+                                ★★★★★
+                            </div>
+                            <p class="text-lg italic mb-6 text-white flex-grow">"The wellness spa after a 2km lap session is exactly what I need. It's not just a swimming pool, it's a complete health sanctuary."</p>
+                            <div class="mt-auto">
+                                <h5 class="font-medium text-white">Sarah T.</h5>
+                                <p class="text-sm text-gray-300">Triathlete</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Facilities Gallery -->
+    <section class="py-24 bg-white dark:bg-slate-900">
+        <div class="container mx-auto px-4">
+            <h2 class="text-center mb-16 gsap-fade-up">Explore The Facilities</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Facility 1 -->
+                <div class="group relative rounded-3xl overflow-hidden h-[400px] shadow-2xl gsap-fade-up">
+                    <img src="images/olympic_pool_1785947316641.png" alt="Olympic Pool" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/30 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 p-8 w-full">
+                        <h4 class="text-white mb-2">Olympic Pool</h4>
+                        <p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">50-meter temperature-controlled pool built to FINA regulations for professional training.</p>
+                    </div>
+                </div>
+                <!-- Facility 2 -->
+                <div class="group relative rounded-3xl overflow-hidden h-[400px] shadow-2xl gsap-fade-up" style="animation-delay: 0.1s;">
+                    <img src="images/sauna_room_1785947327856.png" alt="Wellness Spa" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/30 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 p-8 w-full">
+                        <h4 class="text-white mb-2">Recovery Spa</h4>
+                        <p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">Premium wooden sauna, steam rooms, and cold plunge pools for post-swim muscle recovery.</p>
+                    </div>
+                </div>
+                <!-- Facility 3 -->
+                <div class="group relative rounded-3xl overflow-hidden h-[400px] shadow-2xl gsap-fade-up md:col-span-2 lg:col-span-1" style="animation-delay: 0.2s;">
+                    <img src="images/facility_gym_1785947305041.png" alt="Performance Gym" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/30 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 p-8 w-full">
+                        <h4 class="text-white mb-2">Performance Gym</h4>
+                        <p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">State-of-the-art dryland training facility with panoramic views of the aquatic center.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: CTA (Glassmorphism overlay) -->
+    <section class="relative py-32 bg-gray-900 overflow-hidden">
+        <img src="images/hero_1_1785937011467.png" class="absolute inset-0 w-full h-full object-cover opacity-40">
+        <div class="container mx-auto px-4 relative z-10 text-center text-white">
+            <div class="bg-slate-900/40 backdrop-blur-lg border border-white/20 shadow-xl max-w-3xl mx-auto p-12 rounded-3xl">
+                <h2 class="mb-6 text-white">Ready to Dive In?</h2>
+                <p class="mb-8 text-lg text-white">Join Aquaria today and get 20% off your first month of personalized training or membership.</p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="register.html" class="btn-primary">Become a Member</a>
+                    <a href="contact.html" class="btn-outline text-white border-white hover:bg-white hover:text-primary">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 dark:bg-slate-900 border-t border-gray-200 dark:border-gray-800 pt-20 pb-10">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Col 1 -->
+                <div>
+                    <a href="index.html" class="flex items-center gap-3 group inline-flex mb-6">
+                        <div class="relative flex items-center justify-center w-10 h-10 rounded-[10px] bg-gradient-to-br from-secondary to-blue-600 overflow-hidden shadow-lg shadow-secondary/30 group-hover:shadow-secondary/50 group-hover:scale-105 transition-all duration-300 shrink-0">
+                            <svg class="w-6 h-6 text-white absolute transform group-hover:-translate-y-1 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M2 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0"></path>
+                                <path d="M2 18c2-2 4-2 6 0s4 2 6 0 4-2 6 0"></path>
+                                <path d="M2 6c2-2 4-2 6 0s4 2 6 0 4-2 6 0"></path>
+                            </svg>
+                        </div>
+                        <span class="text-2xl font-heading font-black tracking-widest text-primary dark:text-white uppercase transition-colors">AQUARIA</span>
+                    </a>
+                    <p class="text-sm text-gray-500 dark:text-gray-400 mb-6">Premium swimming academy and aquatic wellness center dedicated to nurturing talent and health.</p>
+                    <div class="flex space-x-4 rtl:space-x-reverse">
+                        <!-- Instagram -->
+                        <a href="#" class="w-12 h-12 rounded-full bg-gray-50 dark:bg-slate-800 border border-gray-200 dark:border-gray-700 text-gray-500 hover:bg-secondary hover:border-secondary hover:text-primary dark:hover:bg-secondary dark:hover:border-secondary dark:hover:text-primary transition-all duration-300 flex items-center justify-center transform hover:-translate-y-1 shadow-sm">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                        </a>
+                        <!-- X (formerly Twitter) -->
+                        <a href="#" class="w-12 h-12 rounded-full bg-gray-50 dark:bg-slate-800 border border-gray-200 dark:border-gray-700 text-gray-500 hover:bg-secondary hover:border-secondary hover:text-primary dark:hover:bg-secondary dark:hover:border-secondary dark:hover:text-primary transition-all duration-300 flex items-center justify-center transform hover:-translate-y-1 shadow-sm">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 22.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                        <!-- Facebook -->
+                        <a href="#" class="w-12 h-12 rounded-full bg-gray-50 dark:bg-slate-800 border border-gray-200 dark:border-gray-700 text-gray-500 hover:bg-secondary hover:border-secondary hover:text-primary dark:hover:bg-secondary dark:hover:border-secondary dark:hover:text-primary transition-all duration-300 flex items-center justify-center transform hover:-translate-y-1 shadow-sm">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <!-- Col 2 -->
+                <div>
+                    <h4 class="font-medium mb-6 dark:text-white">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="about.html" class="text-sm text-gray-500 hover:text-blue-600 dark:text-gray-400 dark:hover:text-secondary transition-colors">About Us</a></li>
+                        <li><a href="pricing.html" class="text-sm text-gray-500 hover:text-blue-600 dark:text-gray-400 dark:hover:text-secondary transition-colors">Memberships</a></li>
+                        <li><a href="contact.html" class="text-sm text-gray-500 hover:text-blue-600 dark:text-gray-400 dark:hover:text-secondary transition-colors">Contact</a></li>
+                        <li><a href="login.html" class="text-sm text-gray-500 hover:text-blue-600 dark:text-gray-400 dark:hover:text-secondary transition-colors">Client Login</a></li>
+                    </ul>
+                </div>
+                <!-- Col 3 -->
+                <div>
+                    <h4 class="font-medium mb-6 dark:text-white">Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="services.html" class="text-sm text-gray-500 hover:text-blue-600 dark:text-gray-400 dark:hover:text-secondary transition-colors">Toddler Splash</a></li>
+                        <li><a href="services.html" class="text-sm text-gray-500 hover:text-blue-600 dark:text-gray-400 dark:hover:text-secondary transition-colors">Youth Academy</a></li>
+                        <li><a href="services.html" class="text-sm text-gray-500 hover:text-blue-600 dark:text-gray-400 dark:hover:text-secondary transition-colors">Adult Fitness</a></li>
+                        <li><a href="services.html" class="text-sm text-gray-500 hover:text-blue-600 dark:text-gray-400 dark:hover:text-secondary transition-colors">Wellness Spa</a></li>
+                    </ul>
+                </div>
+                <!-- Col 4 -->
+                <div>
+                    <h4 class="font-medium mb-6 dark:text-white">Newsletter</h4>
+                    <p class="text-sm text-gray-500 dark:text-gray-400 mb-4">Subscribe for updates, tips, and exclusive offers.</p>
+                    <form class="flex flex-col gap-3">
+                        <input type="email" placeholder="Email Address" class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-slate-800 text-sm focus:outline-none focus:border-primary transition-colors">
+                        <button type="submit" class="btn-primary w-full text-sm py-3">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="border-t border-gray-200 dark:border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-sm text-gray-500 dark:text-gray-400">&copy; 2026 AQUARIA Premium Swimming Academy. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-sm text-gray-500 hover:text-blue-600 dark:text-gray-400 dark:hover:text-secondary transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-sm text-gray-500 hover:text-blue-600 dark:text-gray-400 dark:hover:text-secondary transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            new Swiper(".testimonialSwiper", {
+                slidesPerView: 1,
+                spaceBetween: 30,
+                pagination: {
+                    el: ".swiper-pagination",
+                    clickable: true,
+                },
+                breakpoints: {
+                    768: { slidesPerView: 2 },
+                    1024: { slidesPerView: 3 },
+                }
+            });
+        });
+    </script>
+
+    <!-- Enrollment Modal -->
+    <div id="enroll-modal" class="fixed inset-0 z-[100] flex items-center justify-center hidden opacity-0 transition-opacity duration-300">
+        <div class="absolute inset-0 bg-black/60 backdrop-blur-sm modal-overlay"></div>
+        <div class="relative glass w-full max-w-2xl mx-4 p-8 md:p-12 rounded-3xl shadow-2xl transform scale-95 transition-transform duration-300" id="enroll-modal-content">
+            <button class="absolute top-6 right-6 text-white hover:text-secondary transition-colors close-enroll-modal">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            <h3 class="mb-6 text-white">Enrollment Enquiry</h3>
+            <p class="text-sm text-gray-300 mb-8">Secure your spot in our upcoming batches. Our admissions team will contact you shortly.</p>
+            <form class="space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-medium mb-2 text-gray-300">Student Name</label>
+                        <input type="text" class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 text-white placeholder-gray-400 focus:outline-none focus:border-secondary transition-colors" placeholder="Full Name">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-2 text-gray-300">Age</label>
+                        <input type="number" class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 text-white placeholder-gray-400 focus:outline-none focus:border-secondary transition-colors" placeholder="e.g. 8">
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-medium mb-2 text-gray-300">Phone</label>
+                        <input type="tel" class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 text-white placeholder-gray-400 focus:outline-none focus:border-secondary transition-colors" placeholder="+1 (555) 000-0000">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-2 text-gray-300">Program</label>
+                        <div class="relative">
+                            <select class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 text-white focus:outline-none focus:border-secondary transition-colors appearance-none pr-10">
+                                <option class="text-slate-900">Toddler Water Safety</option>
+                                <option class="text-slate-900">Youth Development</option>
+                                <option class="text-slate-900">Adult Fitness</option>
+                            </select>
+                            <div class="pointer-events-none absolute inset-y-0 right-2 flex items-center px-3 text-white/70">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary w-full text-lg py-4 border-none">Submit Enquiry</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
