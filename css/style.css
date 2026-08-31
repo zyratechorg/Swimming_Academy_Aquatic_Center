@@ -7,8 +7,8 @@
   /* Brand Colors */
   --color-primary: #002147;
   --color-primary-rgb: 0, 33, 71;
-  --color-secondary: #00F2FE;
-  --color-secondary-rgb: 0, 242, 254;
+  --color-secondary: #0088CC;
+  --color-secondary-rgb: 0, 136, 204;
   --color-accent: #E5F3FF;
   
   /* Typography */
@@ -141,7 +141,7 @@ html body .lead { font-weight: 400; font-size: clamp(16px, 1.5vw, 20px); }
 
 .btn-secondary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 25px rgba(0, 242, 254, 0.35);
+  box-shadow: 0 10px 25px rgba(0, 136, 204, 0.35);
   background: #fff;
 }
 
